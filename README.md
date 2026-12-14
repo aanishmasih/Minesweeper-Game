@@ -1,128 +1,147 @@
 # 💣 Minesweeper Game
 
-\<p align="center">   \*\*A Classic Puzzle Game Built with C++\*\*
+### A Classic Logic-Based Puzzle Game Built with C++
 
-A console-based implementation of the classic Minesweeper game, developed using C++ with a focus on logical problem-solving, dynamic data structures, and modular programming.
+A console-based implementation of the classic Minesweeper game, developed using C++. Explore the board, discover hidden cells, and avoid randomly placed mines.
 
-\</p>
+![C++](https://img.shields.io/badge/Language-C%2B%2B-blue?style=flat-square&logo=cplusplus)
+![Game](https://img.shields.io/badge/Type-Console%20Game-0ea5e9?style=flat-square)
+![Status](https://img.shields.io/badge/Status-In%20Development-orange?style=flat-square)
 
 ---
 
 ## 🎮 About the Project
 
-Minesweeper is a classic logic-based puzzle game where players explore a hidden grid while avoiding randomly placed mines.
+Minesweeper is a logic-based puzzle game where players explore a hidden grid while avoiding mines.
 
-This project recreates the traditional Minesweeper experience through a C++ console application. It demonstrates the practical use of programming concepts, including vectors, functions, random number generation, and header files.
+This project recreates the core Minesweeper mechanics using C++. It focuses on dynamic board creation, random mine placement, and neighboring-cell detection.
+
+The goal is to apply fundamental programming concepts through the development of a practical and interactive game.
 
 ## ✨ Features
 
-- 💣 **Random Mine Generation** — Mines are placed randomly across the board.
-- 🧩 **Dynamic Game Board** — Uses C++ vectors to manage the board.
-- 📊 **Flexible Board Sizes** — Supports different board dimensions.
-- 🔢 **Mine Detection Logic** — Calculates neighboring mine information.
-- 🛠️ **Modular Programming** — Separates functionality into reusable components.
-- ⚡ **Console-Based Gameplay** — Lightweight and easy to run.
+- 💣 Random mine placement.
+- 🧩 Dynamic 2D game board using vectors.
+- 📐 Support for different board dimensions.
+- 🔢 Detection of neighboring mines.
+- 🛠️ Modular programming using functions and header files.
+- ⚡ Console-based gameplay.
 
-## 🧰 Technologies & Concepts
+## 🧰 Technologies Used
 
-| Technology               | Purpose                         |
-| ------------------------ | ------------------------------- |
-| C++                      | Core programming language       |
-| STL Vectors              | Dynamic board management        |
-| Functions                | Modular code organization       |
-| Random Number Generation | Mine placement                  |
-| Header Files             | Code separation and reusability |
+| Technology | Purpose |
+|---|---|
+| C++ | Core programming language |
+| 2D Vectors | Dynamic board management |
+| Functions | Organizing game logic |
+| Random Number Generation | Mine placement |
+| Header Files | Code organization |
+| Loops & Conditions | Board processing and mine detection |
 
-## 📁 Project Structure
+## 📂 Project Structure
 
 ```text
 Minesweeper-Game/
 │
-├── main.cpp          # Main game logic
-├── rnd_mine.h        # Random mine module
-└── README.md         # Project documentation
+├── main.cpp
+├── rnd_mine.h
+└── README.md
 ```
+
+## ⚙️ How the Game Works
+
+**1. Board Initialization**
+
+A two-dimensional vector creates the game board and initializes its cells.
+
+**2. Random Mine Placement**
+
+Mines are placed at random positions while avoiding duplicate placements.
+
+**3. Neighbor Detection**
+
+The program checks surrounding cells using nested loops and boundary conditions to identify neighboring mines.
 
 ## 🚀 Getting Started
 
-Follow these steps to run the project locally.
+### Prerequisites
 
-### 1. Clone the Repository
+- C++ compiler (GCC or MinGW)
+- Visual Studio Code or another C++ IDE
+
+### Installation
+
+**1. Clone the repository**
 
 ```bash
 git clone https://github.com/aanishmasih/Minesweeper-Game.git
 ```
 
-### 2. Navigate to the Project
+**2. Open the project directory**
 
 ```bash
 cd Minesweeper-Game
 ```
 
-### 3. Compile the Project
-
-Using a C++ compiler such as GCC:
+**3. Compile the program**
 
 ```bash
 g++ main.cpp -o minesweeper
 ```
 
-### 4. Run the Game
+**4. Run the game**
 
-**Windows:**
+Windows:
 
 ```bash
 .\minesweeper.exe
 ```
 
-**Linux / macOS:**
+Linux / macOS:
 
 ```bash
 ./minesweeper
 ```
 
-*Note: Make sure the required header files are present in the project directory.*
+## 🧠 Concepts Practiced
 
-## 🧠 Learning Objectives
-
-This project provides practical experience with:
-
-- Dynamic memory and vector-based data structures.
-- Nested loops and conditional statements.
-- Random number generation.
-- Functions and modular programming.
-- Problem-solving and logical thinking.
-- Collaborative development using Git and GitHub.
+- Two-dimensional vectors
+- Random number generation
+- Nested loops
+- Conditional statements
+- Functions and modular programming
+- Boundary checking
+- Logical problem-solving
+- Git and GitHub collaboration
 
 ## 👨‍💻 Contributors
 
-\<table> \<tr> \<td align="center"> \<strong>Aanish Masih\</strong> \<br/> Project Contributor \</td> \<td align="center"> \<strong>Shanker Raj\</strong> \<br/> Project Contributor \</td> \</tr> \</table>
+| Name | Contribution |
+|---|---|
+| Aanish Masih | Project development |
+| Shanker Raj | Project development |
 
 ## 🔮 Future Improvements
 
-- Add a graphical user interface (GUI).
-- Introduce multiple difficulty levels.
-- Add a timer and scoring system.
-- Implement flagging functionality.
-- Improve the overall gameplay experience.
+- Multiple difficulty levels
+- Interactive cell selection
+- Mine flagging system
+- Win and loss detection
+- Game timer and scoring
+- Graphical user interface (GUI)
 
-## 🤝 Contributing
+## 🤝 Collaboration
 
-Contributions, suggestions, and improvements are welcome!
+This project is developed collaboratively using Git and GitHub. It provides practical experience in teamwork, version control, and collaborative software development.
 
-1. Fork the repository.
-2. Create a feature branch.
-3. Make your changes.
-4. Submit a pull request.
+## 📌 Project Status
 
-## 📜 License
+**Currently in Development**
 
-This project is developed for educational and learning purposes.
+New features and improvements will be introduced as the project evolves.
 
 ---
 
-\<p align="center">   \*\*Built with C++ | Driven by Logic | Inspired by Classic Gaming\*\*
+### ⭐ Built with C++ | Driven by Logic | Inspired by Classic Minesweeper
 
-⭐ If you find this project interesting, consider giving it a star!
-
-\</p>
+Thanks for visiting our project!
