@@ -6,8 +6,6 @@ A console-based implementation of the classic Minesweeper game, developed using 
 
 \</p>
 
-\<p align="center">   ![Language]\([https://img.shields.io/badge/Language-C%2B%2B-blue?style=for-the-badge&logo=cplusplus](https://img.shields.io/badge/Language-C%2B%2B-blue?style=for-the-badge\&logo=cplusplus))   ![Project]\([https://img.shields.io/badge/Project-Minesweeper-0ea5e9?style=for-the-badge](https://img.shields.io/badge/Project-Minesweeper-0ea5e9?style=for-the-badge))   ![Status]\([https://img.shields.io/badge/Status-In%20Development-orange?style=for-the-badge](https://img.shields.io/badge/Status-In%20Development-orange?style=for-the-badge)) \</p>
-
 ---
 
 ## 🎮 About the Project
