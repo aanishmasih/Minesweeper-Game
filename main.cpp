@@ -2,7 +2,8 @@
 #include <vector>
 #include <cstdlib>
 #include <ctime>
-#include <rnd_mine>
+#include"rnd_mine.h"
+
 using namespace std;
 
 
@@ -42,6 +43,62 @@ void revealMines(vector<vector<char>>& board,
                 display[i][j] = 'M';
         }
     }
+}
+// Main game
+void playGame(vector<vector<char>>& board,
+              vector<vector<char>>& display,
+              int size, int mines)
+{
+    int opened = 0;
+    int safeCells = size * size - mines;
+
+    while (opened < safeCells)
+    {
+        showBoard(display, size);
+
+        int row, col;
+
+        cout << "\nEnter row: ";
+        cin >> row;
+
+        cout << "Enter column: ";
+        cin >> col;
+
+        // Validate input
+        if (row < 0 || row >= size ||
+            col < 0 || col >= size)
+        {
+            cout << "Invalid position! Try again.\n";
+            continue;
+        }
+
+        // Check already opened cell
+        if (display[row][col] != '*')
+        {
+            cout << "Cell already opened! Try again.\n";
+            continue;
+        }
+
+        // Check mine
+        if (board[row][col] == 'M')
+        {
+            cout << "\nGame Over! You hit a mine.\n";
+
+            revealMines(board, display, size);
+            showBoard(display, size);
+
+            return;
+        }
+
+        // Reveal selected cell
+        display[row][col] = board[row][col];
+        opened++;
+
+        cout << "Safe cell!\n";
+    }
+
+    showBoard(display, size);
+    cout << "\nCongratulations! You won the game!\n";
 }
 
 // Main game
